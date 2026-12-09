@@ -13,10 +13,10 @@ npx skills add . --skill degallery-overview degallery-javascript degallery-react
 Install the four DeGallery skills from the public source:
 
 ```bash
-npx skills add mmpotulo28/degallery-agent-skills --skill degallery-overview degallery-javascript degallery-react degallery-auth-and-private-media
+npx skills add mmpotulo28/degallery-skills --skill degallery-overview degallery-javascript degallery-react degallery-auth-and-private-media
 ```
 
-Install one skill by choosing one name after `--skill`, for example `npx skills add mmpotulo28/degallery-agent-skills --skill degallery-react`.
+Install one skill by choosing one name after `--skill`, for example `npx skills add mmpotulo28/degallery-skills --skill degallery-react`.
 
 The product monorepo remains private. Keep this directory as the canonical source and synchronize only its contents to the public skills repository, so the skills do not expose unrelated product code.
 
